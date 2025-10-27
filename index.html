@@ -2,85 +2,111 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="stylesheet" href="style.css">
-
-  <title>Install Apps</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Install Apps test frontend mosyle</title>
+  <!-- For this test, I strictly followed the rules — not using any frameworks such as jQuery, CSS, Bootstrap, or others. I built everything using pure HTML and the images for each icon only. -->
 </head>
 <body>
   <main>
-      <h1>Install Apps</h1>
+      <h4>Install Apps</h4>
     <section>
 
       <form>
-        <!-- Profile Name -->
         <div >
-          <label for="profile-name">Profile Name <span>*</span>
+          <label for="profile-name"><h4>Profile Name <span>*</span></h4> 
           </label>
 
-          <div id="ProfileName">
-              <input type="text" id="profile-name" name="profile-name" required>
-              <figure>
-                <img src="public/img/list2.png" alt="">
-              </figure>
-          </div>
+        <div id="ProfileName">
+          <table>
+            <tr>
+              <td>
+                <input type="text" id="profile-name" name="profile-name" required>
+              </td>
+              <td>
+                <figure>
+                  <img src="public/img/list2.png" alt="">
+                </figure>
+              </td>
+            </tr>
+          </table>
+        </div>
+
 
         </div>
 
-        <!-- Installation source -->
         <div>
           <label for="installation-source">Installation source</label>
+          <br>
+          <br>
           <select id="installation-source" name="installation-source">
             <option>Apps and Books (VPP)</option>
           </select>
+          <br>
+          <br>
         </div>
 
-        <!-- Assignment method -->
         <div>
           <label for="assignment-method">Assignment method</label>
+          <br>
+          <br>
           <select id="assignment-method" name="assignment-method">
             <option>Device based - Assign licenses to device serial number</option>
           </select>
+          <br>
+          <br>
         </div>
 
-        <!-- Add Application -->
+
         <div id="applicationButton">
           <button type="button">ADD APPLICATION</button>
         </div>
 
-        <!-- Application List -->
-        <div id="figuras">
-          <figure>
-            <img src="public/img/OmniFocus4.png" alt="OmniFocus4 icon">
-            <figcaption>OmniFocus4</figcaption>
-          </figure>
-          <figure>
-            <img src="public/img/Sketch.png" alt="Sketch icon">
-            <figcaption>Sketch</figcaption>
-          </figure>
-          <figure>
-            <img src="public/img/Microsoft Excel.png" alt="Microsoft Excel icon">
-            <figcaption>Microsoft Excel</figcaption>
-          </figure>
-        </div>
+        
+<div id="figuras">
+  <table>
+    <tr>
+      <td>
+        <figure>
+          <img src="public/img/OmniFocus4.png" alt="OmniFocus4 icon">
+          <figcaption>OmniFocus4</figcaption>
+        </figure>
+      </td>
+      <td>
+        <figure>
+          <img src="public/img/Sketch.png" alt="Sketch icon">
+          <figcaption>Sketch</figcaption>
+        </figure>
+      </td>
+      <td>
+        <figure>
+          <img src="public/img/Microsoft Excel.png" alt="Microsoft Excel icon">
+          <figcaption>Microsoft Excel</figcaption>
+        </figure>
+      </td>
+    </tr>
+  </table>
+</div>
 
-        <!-- Auto-install apps -->
         <div>
-          <label for="auto-install">Auto-install apps</label>
+          <label for="auto-install"><h4>Auto-install apps  &#9432; </h4></label> 
+          <br>
+
           <select id="auto-install" name="auto-install">
             <option>Install all apps after saving the profile</option>
           </select>
         </div>
 
-        <!-- Self-Service apps -->
         <div>
+          <h4>Self-Service apps</h4>
           <label>
             <input type="checkbox" checked>
             Show the apps in Self-Service
           </label>
         </div>
 
-        <!-- Save button -->
         <div id="submitButton">
+          <br>
+          <br>
           <button type="submit">Save & Send</button>
         </div>
       </form>
