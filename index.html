@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="stylesheet" href="style.css">
+
+  <title>Install Apps</title>
+</head>
+<body>
+  <main>
+      <h1>Install Apps</h1>
+    <section>
+
+      <form>
+        <!-- Profile Name -->
+        <div >
+          <label for="profile-name">Profile Name <span>*</span>
+          </label>
+
+          <div id="ProfileName">
+              <input type="text" id="profile-name" name="profile-name" required>
+              <figure>
+                <img src="public/img/list2.png" alt="">
+              </figure>
+          </div>
+
+        </div>
+
+        <!-- Installation source -->
+        <div>
+          <label for="installation-source">Installation source</label>
+          <select id="installation-source" name="installation-source">
+            <option>Apps and Books (VPP)</option>
+          </select>
+        </div>
+
+        <!-- Assignment method -->
+        <div>
+          <label for="assignment-method">Assignment method</label>
+          <select id="assignment-method" name="assignment-method">
+            <option>Device based - Assign licenses to device serial number</option>
+          </select>
+        </div>
+
+        <!-- Add Application -->
+        <div id="applicationButton">
+          <button type="button">ADD APPLICATION</button>
+        </div>
+
+        <!-- Application List -->
+        <div id="figuras">
+          <figure>
+            <img src="public/img/OmniFocus4.png" alt="OmniFocus4 icon">
+            <figcaption>OmniFocus4</figcaption>
+          </figure>
+          <figure>
+            <img src="public/img/Sketch.png" alt="Sketch icon">
+            <figcaption>Sketch</figcaption>
+          </figure>
+          <figure>
+            <img src="public/img/Microsoft Excel.png" alt="Microsoft Excel icon">
+            <figcaption>Microsoft Excel</figcaption>
+          </figure>
+        </div>
+
+        <!-- Auto-install apps -->
+        <div>
+          <label for="auto-install">Auto-install apps</label>
+          <select id="auto-install" name="auto-install">
+            <option>Install all apps after saving the profile</option>
+          </select>
+        </div>
+
+        <!-- Self-Service apps -->
+        <div>
+          <label>
+            <input type="checkbox" checked>
+            Show the apps in Self-Service
+          </label>
+        </div>
+
+        <!-- Save button -->
+        <div id="submitButton">
+          <button type="submit">Save & Send</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
